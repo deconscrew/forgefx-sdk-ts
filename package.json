@@ -1,0 +1,40 @@
+{
+  "name": "@deconscrew/forgefx-sdk-ts",
+  "version": "1.0.1",
+  "description": "Official TypeScript SDK for the ForgeFX / Outlaw Code Studio Licensing API",
+  "author": "Outlaw Code Studio",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deconscrew/forgefx-sdk-ts"
+  },
+  "keywords": [
+    "forgefx",
+    "outlaw-code-studio",
+    "licensing",
+    "sdk",
+    "typescript",
+    "api"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@deconscrew/forgefx-sdk-ts": "^1.0.0"
+  }
+}
